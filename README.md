@@ -20,3 +20,9 @@ SQL · Tableau
 
 ## Dashboard
 Tableau Public link: https://public.tableau.com/app/profile/sena.k.pr.l./viz/OyunGelirleriveKullancAnalizi-FinalProje/OyunGelirleriveKullancAnalizi
+
+## Dashboard Preview
+
+![Dashboard overview](Screenshot%202026-12-24%20151751.png)
+
+![Additional dashboard view](Screenshot%202026-12-24%20151806.png)
